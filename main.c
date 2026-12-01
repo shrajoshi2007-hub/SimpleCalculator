@@ -18,8 +18,8 @@ int main()
     switch(choice)
     {
         case '+':
-            
-
+		printf("Result=",a+b);
+		break;
         case '-':
             
 
