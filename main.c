@@ -23,17 +23,9 @@ int main()
         case '-':
 		printf("Result=%d",a-b);
 		break;
-            
-
         case '*':
-<<<<<<< HEAD
-	
-=======
 		printf("results=%d",a*b);
 		break;
->>>>>>> e0ea258159fb10fb1115b39cea19613422bd9a79
-            
-
         case '/':
             if(b != 0)
                 printf("Result = %d", a / b);
