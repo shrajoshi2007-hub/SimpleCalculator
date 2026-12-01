@@ -24,6 +24,8 @@ int main()
             
 
         case '*':
+		printf("results=%d",a*b);
+		break;
             
 
         case '/':
